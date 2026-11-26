@@ -1,5 +1,9 @@
 # Changelog — Constitutional Compression
 
+## 1.2 (2026-07)
+
+- V1.2 (35 pp) — revised final manuscript; supersedes V1.1.
+
 ## 1.1 (2026-07)
 
 - V1 (55 pp) — superseded 2026-10-12 by V1.1 (34 pp), tightened and reconfirmed.

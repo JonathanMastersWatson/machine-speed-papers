@@ -2,7 +2,7 @@
 
 *Where Human-in-the-Loop Goes at Machine Speed*
 
-**The Machine Speed Papers, No. 04 — Version 1.1 (2026-08)**  
+**The Machine Speed Papers, No. 04 — Version 1.2 (2026-08)**  
 **Jonathan M. Watson**, Independent Researcher
 
 ## Files
@@ -18,4 +18,4 @@ CC BY 4.0 — see `../../LICENSE`. Share and adapt freely, with attribution to J
 
 ## Cite
 
-Watson, J.M. (2026). *Upstream: Where Human-in-the-Loop Goes at Machine Speed.* The Machine Speed Papers, No. 04, Version 1.1. https://github.com/JonathanMastersWatson/machine-speed-papers
+Watson, J.M. (2026). *Upstream: Where Human-in-the-Loop Goes at Machine Speed.* The Machine Speed Papers, No. 04, Version 1.2. https://github.com/JonathanMastersWatson/machine-speed-papers

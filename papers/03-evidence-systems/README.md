@@ -2,7 +2,7 @@
 
 *Why Independent Witnesses Emerge at Machine Speed*
 
-**The Machine Speed Papers, No. 03 — Version 1.1 (2026-07)**  
+**The Machine Speed Papers, No. 03 — Version 1.2 (2026-07)**  
 **Jonathan M. Watson**, Independent Researcher
 
 ## Files
@@ -18,4 +18,4 @@ CC BY 4.0 — see `../../LICENSE`. Share and adapt freely, with attribution to J
 
 ## Cite
 
-Watson, J.M. (2026). *Evidence Systems: Why Independent Witnesses Emerge at Machine Speed.* The Machine Speed Papers, No. 03, Version 1.1. https://github.com/JonathanMastersWatson/machine-speed-papers
+Watson, J.M. (2026). *Evidence Systems: Why Independent Witnesses Emerge at Machine Speed.* The Machine Speed Papers, No. 03, Version 1.2. https://github.com/JonathanMastersWatson/machine-speed-papers

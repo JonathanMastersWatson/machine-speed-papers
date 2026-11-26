@@ -1,5 +1,9 @@
 # Changelog — Upstream
 
+## 1.2 (2026-08)
+
+- V1.2 (70 pp) — revised final manuscript; supersedes V1.1.
+
 ## 1.1 (2026-08)
 
 - First public release: V1.1 (69 pp), 2026-10-12.

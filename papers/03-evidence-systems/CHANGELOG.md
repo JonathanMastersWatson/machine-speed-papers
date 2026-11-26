@@ -1,5 +1,9 @@
 # Changelog — Evidence Systems
 
+## 1.2 (2026-07)
+
+- V1.2 (42 pp) — revised final manuscript; supersedes V1.1.
+
 ## 1.1 (2026-07)
 
 - V1 (67 pp, circulated privately) — superseded 2026-10-12 by V1.1 (41 pp), tightened and reconfirmed.
