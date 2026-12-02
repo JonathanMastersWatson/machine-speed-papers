@@ -2,7 +2,7 @@
 
 *Where Human-in-the-Loop Goes at Machine Speed*
 
-**Jonathan M. Watson** — The Machine Speed Papers, No. 4 — Version 1.1 — 2026-07
+**Jonathan M. Watson** — The Machine Speed Papers, No. 4 — Version 1.2 — August 2026
 
 *Draft — prepared from the paper text for author review and approval. The paper governs in case of any discrepancy.*
 
@@ -54,7 +54,7 @@ The dangerous half: once most volume flows through the gate without incident, at
 
 ## The morning the table went down
 
-The benefit table stops responding at 09:14 on a Tuesday. The gate cannot evaluate. It stops — eleven thousand claims held in thirty-three minutes — because the COO decided four weeks earlier, in a room, that stop was the behaviour. The chaos is the policy working. The record shows exactly what was ungoverned, for how long, and what was done about it.
+The benefit table stops responding at 09:14 on a Tuesday. The gate cannot evaluate. It stops — eleven thousand claims held in thirty-three minutes — because the COO decided four weeks earlier, in a room, that stop was the behaviour. The chaos is the policy working. The record shows exactly what was held, for how long, and the reason attached to each one.
 
 Two years earlier, the same outage: assessors worked from memory for thirty-three minutes, most of them right, some not. Nothing flagged. Ask six months later which claims were paid during those minutes and nobody can tell you — not because someone is hiding it, but because the question was never capable of being answered. One morning was loud and left a complete record. The other was quiet and left nothing. The quiet one is the dangerous one, and that is the whole point of the sixth question.
 

@@ -2,7 +2,7 @@
 
 *Why Independent Witnesses Emerge at Machine Speed*
 
-**Jonathan M. Watson** — The Machine Speed Papers, No. 3 — Version 1.1 — 2026-07
+**Jonathan M. Watson** — The Machine Speed Papers, No. 3 — Version 1.2 — July 2026
 
 *Draft — prepared from the paper text for author review and approval. The paper governs in case of any discrepancy.*
 
@@ -38,7 +38,7 @@ Five things turn out to be necessary, and no more. A captured event — taken in
 
 Every one of them fails the whole system if it is missing.
 
-One constraint follows: a witness must never fabricate confidence. When the integrity of evidence cannot itself be established, the witness discloses that it cannot attest — and that disclosure is captured, chained, and anchored like any other record. A gap the witness declares is evidence. A gap it conceals is the self-attestation problem returning through the back door. An execution boundary fails closed; a witness fails transparently.
+One constraint follows: a witness must never fabricate confidence. When the integrity of evidence cannot itself be established, the witness discloses that it cannot attest — and that disclosure is captured, chained, and anchored like any other record. A gap the witness declares is evidence. A gap it conceals is the self-attestation problem returning through the back door. An execution boundary holds — execution does not proceed, and the reason is named; a witness fails transparently.
 
 And what does not belong on the list: verification that the captured event is true. The witness is not an investigator. It establishes that a specific record existed, unaltered, at a specific time — not that the record's content was accurate. Nobody asks a security camera whether the person it filmed was telling the truth. The camera that also tried to judge guilt would be a worse camera and a bad judge.
 
