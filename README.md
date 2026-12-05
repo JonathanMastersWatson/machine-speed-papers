@@ -22,6 +22,7 @@ Reading order: Papers 1–6 first, then Paper Zero last — and then back to Pap
 | 4 | [Upstream](papers/04-upstream/) — *Where Human-in-the-Loop Goes at Machine Speed* (V1.2) | Published |
 | 5 | [The Execution Surface](papers/05-the-execution-surface/) — *Why Distributed Compute Cannot Be Shared* (V1.1) | Published |
 | 6 | [Machine-Speed Economics](papers/06-machine-speed-economics/) — *How Evidence Becomes the Price Signal* (V0.2) | Draft |
+| 7 | [What the Record Can Prove](papers/07-what-the-record-can-prove/) — *Per-Action Execution Evidence and the Underwriting of Agentic AI* (V1.0) | Published |
 | 0 | [The Industrialization of Cognition](papers/paper-zero-the-industrialization-of-cognition/) — *Transformed* (V0.1) | Executive-summary placeholder |
 
 The arc: governance doesn't disappear at machine speed — it redistributes. Interpretation moves upstream, enforcement compresses to a minimal kernel at the execution boundary, and accountability moves downstream into independently witnessed evidence. Papers 1–5 establish the components; Paper 6 assembles the running machine; Paper Zero closes by following the money to the individual — then the reader starts over at Paper 1.
