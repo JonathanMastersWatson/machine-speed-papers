@@ -14,16 +14,16 @@ The central question:
 
 Reading order: Papers 1–6 first, then Paper Zero last — and then back to Paper 1. Paper Zero is numbered zero because it is meant to be read last, and then first. The table and the folder order below follow that loop.
 
-| No. | Paper | Status |
-|-----|-------|--------|
-| 1 | [Execution-Boundary Governance](papers/01-execution-boundary-governance/) — *A Runtime Control Model for Autonomous Systems* (V2.1) | Published |
-| 2 | [Constitutional Compression](papers/02-constitutional-compression/) — *The Emergence of Minimal Governance at Machine Speed* (V1.2) | Published |
-| 3 | [Evidence Systems](papers/03-evidence-systems/) — *Why Independent Witnesses Emerge at Machine Speed* (V1.2) | Published |
-| 4 | [Upstream](papers/04-upstream/) — *Where Human-in-the-Loop Goes at Machine Speed* (V1.2) | Published |
-| 5 | [The Execution Surface](papers/05-the-execution-surface/) — *Why Distributed Compute Cannot Be Shared* (V1.1) | Published |
-| 6 | [Machine-Speed Economics](papers/06-machine-speed-economics/) — *How Evidence Becomes the Price Signal* (V0.2) | Draft |
-| 7 | [What the Record Can Prove](papers/07-what-the-record-can-prove/) — *Per-Action Execution Evidence and the Underwriting of Agentic AI* (V1.0) | Published |
-| 0 | [The Industrialization of Cognition](papers/paper-zero-the-industrialization-of-cognition/) — *Transformed* (V0.1) | Executive-summary placeholder |
+| No. | Paper | Status | SSRN |
+|-----|-------|--------|------|
+| 1 | [Execution-Boundary Governance](papers/01-execution-boundary-governance/) — *A Runtime Control Model for Autonomous Systems* (V2.1) | Published | [7034678](https://ssrn.com/abstract=7034678) |
+| 2 | [Constitutional Compression](papers/02-constitutional-compression/) — *The Emergence of Minimal Governance at Machine Speed* (V1.2) | Published | [7199200](https://ssrn.com/abstract=7199200) |
+| 3 | [Evidence Systems](papers/03-evidence-systems/) — *Why Independent Witnesses Emerge at Machine Speed* (V1.2) | Published | [7207219](https://ssrn.com/abstract=7207219) |
+| 4 | [Upstream](papers/04-upstream/) — *Where Human-in-the-Loop Goes at Machine Speed* (V1.2) | Published | [7211100](https://ssrn.com/abstract=7211100) |
+| 5 | [The Execution Surface](papers/05-the-execution-surface/) — *Why Distributed Compute Cannot Be Shared* (V1.1) | Published | [7626318](https://ssrn.com/abstract=7626318) |
+| 6 | [Machine-Speed Economics](papers/06-machine-speed-economics/) — *How Evidence Becomes the Price Signal* (V0.2) | Draft | [7626378](https://ssrn.com/abstract=7626378) |
+| 7 | [What the Record Can Prove](papers/07-what-the-record-can-prove/) — *Per-Action Execution Evidence and the Underwriting of Agentic AI* (V1.0) | Published | — |
+| 0 | [The Industrialization of Cognition](papers/paper-zero-the-industrialization-of-cognition/) — *Transformed* (V0.1) | Executive-summary placeholder | — |
 
 The arc: governance doesn't disappear at machine speed — it redistributes. Interpretation moves upstream, enforcement compresses to a minimal kernel at the execution boundary, and accountability moves downstream into independently witnessed evidence. Papers 1–5 establish the components; Paper 6 assembles the running machine; Paper Zero closes by following the money to the individual — then the reader starts over at Paper 1.
 
