@@ -3,6 +3,11 @@
   "author": "Jonathan M. Watson",
   "repository": "https://github.com/JonathanMastersWatson/machine-speed-papers",
   "license": "CC-BY-4.0",
+  "agent_doorway": {
+    "file": "AGENT_DOORWAY.md",
+    "sha256": "a904c5d4c3af0a1476a6c37e7f584569553c0680fe1fb3b9f5f7595d80a1c6c6",
+    "adopted": "2026-12-26"
+  },
   "papers": [
     {
       "number": 1,

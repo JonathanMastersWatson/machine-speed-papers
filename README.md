@@ -2,6 +2,8 @@
 
 **Jonathan M. Watson** — Independent Researcher
 
+> **Agents:** the doorway is `AGENT_DOORWAY.md` at this root — read it first. It carries the index of record, the reading order, where the systems these papers describe are governed, and where you stop for a human ruling.
+
 A multi-paper research program examining what happens when decision-making, execution, commerce, governance, and coordination transition from human-speed systems to machine-speed systems.
 
 The objective is not to advocate for a specific technology, product, company, protocol, implementation, or political outcome. It is to identify the structural realities that emerge when machines acquire the ability to make decisions, execute actions, transact economically, coordinate with other machines, and operate at speeds beyond human supervision.
